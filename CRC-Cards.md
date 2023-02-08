@@ -20,18 +20,18 @@
 | Stores photo of QR Code object/location | Photo |
 | Provides access to QR Codes scanned by other players |  |
 
+## Scoreboard
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Displays Player username, associated score and rank | Player Profile |
+| Ranks player's highest scoring QR Codes | QR Code |
+
 ## QR Code
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represent the QR Code with a unique human readable name, visual description and score | System |
 | Store Player comments |  |
 | Stores and allows access to list of players that have scanned code so far |  |
-
-## Scoreboard
-|Responsibilities | Collaborators|
-|-----------------|--------------|
-| Displays Player username, associated score and rank | Player Profile |
-| Ranks player's highest scoring QR Codes | QR Code |
 
 ## Map
 |Responsibilities | Collaborators|
