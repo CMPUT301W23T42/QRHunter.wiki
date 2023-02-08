@@ -1,6 +1,8 @@
 ## Player
-## Game QR Codes
-## Player Profile
+| Responsibilities
+| ---------------- |
+|                  |
+|                  |  
 ## Searching
 ## Location
 ## Scoring
