@@ -1,8 +1,8 @@
 ## Player
-| Responsibilities
-| ---------------- |
-|                  |
-|                  |  
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|                  |               |
+|                  |               |
 ## Searching
 ## Location
 ## Scoring
