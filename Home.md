@@ -9,11 +9,11 @@ Luke Slevinsky - LukeSlev
 
 Project Part 2 Deliverables
 
-[Use Case Specifications]
-[User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)
-[Project Timeline / Release Plan]
-[Glossary]
-[Work Distribution]
+[Use Case Specifications]  
+[User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)  
+[Project Timeline / Release Plan]  
+[Glossary]  
+[Work Distribution]  
 Project Part 3 Deliverables
 
 [UML Diagram]
