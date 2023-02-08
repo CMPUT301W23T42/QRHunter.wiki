@@ -9,6 +9,7 @@
 | Can access Scoreboard to view other players scores and ranking | Scoreboard |
 | Allows or denies storing of Location |  |
 | Can view other player profiles |  |
+
 ## Player Profile
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -18,9 +19,38 @@
 | Displays all scanned scanned QR Codes, total score, highest and lowest scoring QR Code, and total number of QR Codes scanned | Scoreboard |
 | Stores photo of QR Code object/location | Photo |
 | Provides access to QR Codes scanned by other players |  |
+
 ## QR Code
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represent the QR Code with a unique human readable name, visual description and score | System |
 | Store Player comments |  |
 | Stores and allows access to list of players that have scanned code so far |  |
+
+## Scoreboard
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Displays Player username, associated score and rank | Player Profile |
+| Ranks player's highest scoring QR Codes | QR Code |
+
+## Map
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Represents a map of Locations of QR Codes | Location |
+| Enables Players to find nearby QR Codes | QR Codes |
+
+## Location
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Represents Location of QR Codes | QR Code |
+| Provides Location data to Map | Map |
+
+# Photo
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Provides physical representation of QR Code | Player Profile |
+|  | Camera |
+
+# 
+|Responsibilities | Collaborators|
+|-----------------|--------------|
