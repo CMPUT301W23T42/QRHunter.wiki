@@ -12,9 +12,9 @@ Luke Slevinsky - LukeSlev
 ## Project Part 2 Deliverables
 
 [CRC Cards](https://github.com/CMPUT301W23T42/QRHunter/wiki/CRC-Cards) 
+[Product Backlog](https://github.com/CMPUT301W23T42/QRHunter/issues)  
 [Use Case Specifications](https://github.com/CMPUT301W23T42/QRHunter/wiki/Use-Case-Specification)  
 [User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)   
-[Product Backlog](https://github.com/CMPUT301W23T42/QRHunter/issues)  
 [Work Distribution](https://github.com/CMPUT301W23T42/QRHunter/wiki/Work-Distribution)  
   
 ## Project Part 3 Deliverables
