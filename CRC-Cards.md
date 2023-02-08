@@ -45,12 +45,31 @@
 | Represents Location of QR Codes | QR Code |
 | Provides Location data to Map | Map |
 
-# Photo
+## Photo
 |Responsibilities | Collaborators|
 |-----------------|--------------|
 | Provides physical representation of QR Code | Player Profile |
 |  | Camera |
 
-# Camera
+## Camera
 |Responsibilities | Collaborators|
 |-----------------|--------------|
+| Represents the Device Camera | Device |
+| Scans QR Code | QR Code |
+| Takes Photo of QR Code Object/Location | Photo |
+
+## System
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Represents the Application System on Device | Device |
+| Prompts User for Photo | Photo |
+| Prompts User to keep Location | Location |
+| Updates Player Profile info | Player Profile |
+| Does game stuff |  |
+
+## Device
+|Responsibilities | Collaborators|
+|-----------------|--------------|
+| Represents the Device |  |
+| Allows Player interaction | Player |
+| Runs the Application System | System |
