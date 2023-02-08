@@ -1,9 +1,9 @@
 # Project Work Distribution
 ## Part 2
 
-### CRC Cards
-[Daniel Castro](https://github.com/Danielaca18)  
-[Zihan Hossain](https://github.com/zihan001) 
+### CRC Cards 
+[Zihan Hossain](https://github.com/zihan001)  
+[Daniel Castro](https://github.com/Danielaca18) 
 
 ### Project Backlog
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)  
