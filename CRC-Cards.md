@@ -9,7 +9,6 @@
 | Can access Scoreboard to view other players scores and ranking | Scoreboard |
 | Allows or denies storing of Location |  |
 | Can view other player profiles |  |
-|  | Camera |
 ## Player Profile
 ## Searching
 ## Location
