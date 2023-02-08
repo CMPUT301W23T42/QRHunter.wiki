@@ -1,5 +1,5 @@
 ## Player
-| Responsibilities | Collaborators |
+| ### Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Represents the player | System |
 | Player interacts with application system on device | Device |
