@@ -1,3 +1,4 @@
+#Welcome to the SkipTheLibrary wiki!
 ## Team Members:
 
 Qiufeng Du - QFD-Felix
