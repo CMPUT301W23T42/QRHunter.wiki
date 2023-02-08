@@ -1,12 +1,12 @@
-# Part 2
-## Product Backlog Contributors
 
-## CRC Cards
+## Part 2
+### Use Case Specifications
+### User Interface Mockup
+### CRC Cards
+### Work Distribution
 
-## Story
+## Part 3
 
-# Part 3
+## Part 4
 
-# Part 4
-
-# Part 5
+## Part 5
