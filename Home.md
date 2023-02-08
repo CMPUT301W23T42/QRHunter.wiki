@@ -1,12 +1,12 @@
 # Welcome to the SkipTheLibrary wiki!
 ## Team Members:
 
-Qiufeng Du - QFD-Felix
-Tymoore Jamal - tymoorej
-Bryn Leonard-Fortune - BrynL-F
-Logan McDonald - lwmcdona
-Gillian Pierce - gillianpierce
-Luke Slevinsky - LukeSlev
+Qiufeng Du - QFD-Felix  
+Tymoore Jamal - tymoorej  
+Bryn Leonard-Fortune - BrynL-F  
+Logan McDonald - lwmcdona  
+Gillian Pierce - gillianpierce  
+Luke Slevinsky - LukeSlev  
 
 ## Project Part 2 Deliverables
 
