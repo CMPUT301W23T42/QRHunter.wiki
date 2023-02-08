@@ -2,6 +2,7 @@
 ## Team Members:
 
 Isaac Stamatelakis - Isaac-Stamatelakis 
+
 Tymoore Jamal - tymoorej  
 Bryn Leonard-Fortune - BrynL-F  
 Logan McDonald - lwmcdona  
