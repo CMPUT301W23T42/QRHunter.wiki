@@ -1,7 +1,7 @@
 # Welcome to the QRHunter wiki!
 ## Team Members:
 
-Isaac Stamatelakis - isaac-Stamatelakis 
+Isaac Stamatelakis - Isaac-Stamatelakis 
 Tymoore Jamal - tymoorej  
 Bryn Leonard-Fortune - BrynL-F  
 Logan McDonald - lwmcdona  
