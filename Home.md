@@ -15,6 +15,7 @@ Luke Slevinsky - LukeSlev
 [Product Backlog](https://github.com/CMPUT301W23T42/QRHunter/issues)  
 [Use Case Specifications](https://github.com/CMPUT301W23T42/QRHunter/wiki/Use-Case-Specification)  
 [User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)   
+  
 [Work Distribution](https://github.com/CMPUT301W23T42/QRHunter/wiki/Work-Distribution)  
   
 ## Project Part 3 Deliverables
