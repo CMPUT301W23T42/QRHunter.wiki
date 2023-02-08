@@ -12,9 +12,8 @@ Luke Slevinsky - LukeSlev
 
 [Use Case Specifications](https://github.com/CMPUT301W23T42/QRHunter/wiki/Use-Case-Specification)  
 [User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)  
-[Project Timeline / Release Plan]  
-[Glossary]  
-[Work Distribution]  
+[Glossary](https://github.com/CMPUT301W23T42/QRHunter/wiki/Glossary)  
+[Work Distribution]()  
   
 ## Project Part 3 Deliverables
 
