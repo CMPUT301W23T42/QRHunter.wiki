@@ -10,7 +10,7 @@ Luke Slevinsky - LukeSlev
 
 ## Project Part 2 Deliverables
 
-[Use Case Specifications]  
+[Use Case Specifications](https://github.com/CMPUT301W23T42/QRHunter/wiki/Use-Case-Specification)  
 [User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)  
 [Project Timeline / Release Plan]  
 [Glossary]  
