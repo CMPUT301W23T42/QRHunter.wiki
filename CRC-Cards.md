@@ -11,7 +11,7 @@
 | Can view other player profiles |  |
 ## Player Profile
 | Responsibilities | Collaborators |
-|----------------------------------|
+|------------------|---------------|
 | Displays players username, contact information | Player |
 | Reads device information for log in user | Device |
 | Display estimated ranking of Player and relative ranking of highest scoring QR Code | QR Code |
