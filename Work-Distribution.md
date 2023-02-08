@@ -2,19 +2,20 @@
 ## Part 2
 
 ### CRC Cards
-[]
-[]
+[]  
+[]  
 
 ### Project Backlog
-[]
-[]
+[]  
+[]  
 
 ### Use Case Specifications
-[]
-[]
+[]  
+[]  
+
 ### User Interface Mockup
-[]
-[]
+[]  
+[]  
 
 ## Part 3
 
