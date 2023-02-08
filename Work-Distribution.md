@@ -1,9 +1,20 @@
-
+# Project Work Distribution
 ## Part 2
-### Use Case Specifications
-### User Interface Mockup
+
 ### CRC Cards
-### Work Distribution
+[]
+[]
+
+### Project Backlog
+[]
+[]
+
+### Use Case Specifications
+[]
+[]
+### User Interface Mockup
+[]
+[]
 
 ## Part 3
 
