@@ -18,8 +18,9 @@
 | Displays all scanned scanned QR Codes, total score, highest and lowest scoring QR Code, and total number of QR Codes scanned | Scoreboard |
 | Stores photo of QR Code object/location | Photo |
 | Provides access to QR Codes scanned by other players |  |
-## Searching
-## Location
-## Scoring
-## Privacy
-## Owner
+## QR Code
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent the QR Code with a unique human readable name, visual description and score | System |
+| Store Player comments |  |
+| Stores and allows access to list of players that have scanned code so far |  |
