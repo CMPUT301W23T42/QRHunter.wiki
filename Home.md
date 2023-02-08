@@ -1,4 +1,4 @@
-# Welcome to the SkipTheLibrary wiki!
+# Welcome to the QRHunter wiki!
 ## Team Members:
 
 Qiufeng Du - QFD-Felix  
