@@ -1,7 +1,7 @@
 # Welcome to the QRHunter wiki!
 ## Team Members:
 
-Qiufeng Du - QFD-Felix  
+Isaac Stamatelakis - isaac-Stamatelakis 
 Tymoore Jamal - tymoorej  
 Bryn Leonard-Fortune - BrynL-F  
 Logan McDonald - lwmcdona  
