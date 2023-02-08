@@ -51,6 +51,6 @@
 | Provides physical representation of QR Code | Player Profile |
 |  | Camera |
 
-# 
+# Camera
 |Responsibilities | Collaborators|
 |-----------------|--------------|
