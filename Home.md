@@ -21,8 +21,9 @@ Luke Slevinsky - LukeSlev
 [UML Diagram]  
 [Current Structure for Testing]  
 [Entity Classes]  
-[Work Distribution]  
-Project Part 4 Deliverables
+[Work Distribution]
+
+## Project Part 4 Deliverables
 
 [Code Base]  
 [UML Diagram - Now with comments]  
@@ -32,6 +33,7 @@ Project Part 4 Deliverables
 [Unit Tests]  
 [Intent Tests]  
 [Reuse Statement]  
+
 ## Project Part 5 Deliverables  
 
 [Code Base]  
