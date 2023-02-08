@@ -18,30 +18,9 @@ Luke Slevinsky - LukeSlev
   
 ## Project Part 3 Deliverables
 
-[UML Diagram]  
-[Current Structure for Testing]  
-[Entity Classes]  
-[Work Distribution]
 
 ## Project Part 4 Deliverables
 
-[Code Base]  
-[UML Diagram - Now with comments]  
-[Work Distribution]  
-[Javadoc]  
-[Updated Release Plan - ahead of schedule]  
-[Unit Tests]  
-[Intent Tests]  
-[Reuse Statement]  
 
 ## Project Part 5 Deliverables  
 
-[Code Base]  
-[UML Diagram - Entity-Control-Boundary pattern]  
-[Work Distribution]  
-[Javadoc]  
-[Updated Release Plan - finished]  
-[Unit Tests]  
-[Intent Tests]  
-[Reuse Statement]  
-[Video]  
