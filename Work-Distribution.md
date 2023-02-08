@@ -2,7 +2,7 @@
 ## Part 2
 
 ### CRC Cards
-[Daniel Castro](https://github.com/Danielaca18) 
+[Daniel Castro](https://github.com/Danielaca18)  
 [Zihan Hossain](https://github.com/zihan001) 
 
 ### Project Backlog
