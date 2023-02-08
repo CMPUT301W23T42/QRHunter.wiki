@@ -3,6 +3,7 @@
 | ---------------- | ------------- |
 |                  |               |
 |                  |               |
+## Player Profile
 ## Searching
 ## Location
 ## Scoring
