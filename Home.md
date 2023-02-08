@@ -1,4 +1,4 @@
-# Team Members:
+## Team Members:
 
 Qiufeng Du - QFD-Felix
 Tymoore Jamal - tymoorej
@@ -7,7 +7,7 @@ Logan McDonald - lwmcdona
 Gillian Pierce - gillianpierce
 Luke Slevinsky - LukeSlev
 
-# Project Part 2 Deliverables
+## Project Part 2 Deliverables
 
 [Use Case Specifications]  
 [User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)  
@@ -15,7 +15,7 @@ Luke Slevinsky - LukeSlev
 [Glossary]  
 [Work Distribution]  
   
-# Project Part 3 Deliverables
+## Project Part 3 Deliverables
 
 [UML Diagram]  
 [Current Structure for Testing]  
@@ -31,7 +31,7 @@ Project Part 4 Deliverables
 [Unit Tests]  
 [Intent Tests]  
 [Reuse Statement]  
-# Project Part 5 Deliverables  
+## Project Part 5 Deliverables  
 
 [Code Base]  
 [UML Diagram - Entity-Control-Boundary pattern]  
