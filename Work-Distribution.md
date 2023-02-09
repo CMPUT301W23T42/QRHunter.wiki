@@ -13,7 +13,7 @@
 []()  
 
 ### User Interface Mockup
-[]()  
+[Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
 []()  
 
 ## Part 3
