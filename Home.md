@@ -1,13 +1,12 @@
 # Welcome to the QRHunter wiki!
 ## Team Members:
 
-Isaac Stamatelakis - Isaac-Stamatelakis 
-
-Tymoore Jamal - tymoorej  
-Bryn Leonard-Fortune - BrynL-F  
-Logan McDonald - lwmcdona  
-Gillian Pierce - gillianpierce  
-Luke Slevinsky - LukeSlev  
+Isaac Stamatelakis: Isaac-Stamatelakis
+azhossai zihan001
+Daniel Castro: DanielACa18
+Priyanshu Rastogi: Oriyans-sunset
+Samrathjit Sandhu: Sam-Sandhu
+ruiyu2 roy20010327
 
 ## Project Part 2 Deliverables
 
