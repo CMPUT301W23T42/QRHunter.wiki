@@ -2,10 +2,15 @@
 ## Team Members:
 
 Isaac Stamatelakis: Isaac-Stamatelakis
+
 azhossai zihan001
+
 Daniel Castro: DanielACa18
+
 Priyanshu Rastogi: Oriyans-sunset
+
 Samrathjit Sandhu: Sam-Sandhu
+
 ruiyu2 roy20010327
 
 ## Project Part 2 Deliverables
