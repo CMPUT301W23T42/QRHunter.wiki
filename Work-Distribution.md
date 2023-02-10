@@ -14,8 +14,8 @@
 
 ### User Interface Mockup
 [Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
-[]()  
-
+[Ruiyu Yuan](https://github.com/roy20010327)  
+[]()
 ## Part 3
 
 ## Part 4
