@@ -34,9 +34,10 @@
 ## QR Code
 | Responsibilities | Collaborators |
 |------------------|---------------|
+| Store Player comments | Player |
 | Represent the QR Code with a unique human readable name, visual description and score |  |
-| Store Player comments |  |
 | Stores and allows access to list of players that have scanned code so far |  |
+|  | Photo |
 
 ## Map
 |Responsibilities | Collaborators|
