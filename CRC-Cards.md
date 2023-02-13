@@ -28,8 +28,7 @@
 ## Wallet
 | Responsibilities | Collaborators |
 |-----------------|---------------|
-| Displays all scanned QR codes | QR Code, Player Profile |
-| Stores Photo of QR Code Object/Location | Camera |
+| Displays info of all scanned QR Codes | QR Code, Player Profile |
 | Displays unique name for each QR code |  |
 
 ## QR Code
