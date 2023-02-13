@@ -11,7 +11,7 @@ Priyanshu Rastogi: Oriyans-sunset
 
 Samrathjit Sandhu: Sam-Sandhu
 
-ruiyu2 roy20010327
+Ruiyu Yuan roy20010327
 
 ## Project Part 2 Deliverables
 
