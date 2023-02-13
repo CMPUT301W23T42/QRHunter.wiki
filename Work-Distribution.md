@@ -11,7 +11,7 @@
 ### Use Case Specifications and User Interface Mockup
 [Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
 [Ruiyu Yuan](https://github.com/roy20010327)  
-[Priyanshu Rastogi](https://github.com/Oriyans-sunset)
+[Priyanshu Rastogi](https://github.com/Oriyans-sunset) <br>
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)
 ## Part 3
 
