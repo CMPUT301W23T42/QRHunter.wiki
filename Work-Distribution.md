@@ -8,7 +8,7 @@
 ### Project Backlog
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)  
 
-### Use Case Specifications and User Interface Mockup
+### User Interface Mockup and Storyboard Sequences
 [Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
 [Ruiyu Yuan](https://github.com/roy20010327)  
 [Priyanshu Rastogi](https://github.com/Oriyans-sunset) <br>
