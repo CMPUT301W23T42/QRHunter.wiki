@@ -12,6 +12,7 @@
 [Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
 [Ruiyu Yuan](https://github.com/roy20010327)  
 [Priyanshu Rastogi](https://github.com/Oriyans-sunset)
+[Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)
 ## Part 3
 
 ## Part 4
