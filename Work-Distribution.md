@@ -15,7 +15,7 @@
 ### User Interface Mockup
 [Samrathjit Sandhu](https://github.com/Sam-Sandhu)  
 [Ruiyu Yuan](https://github.com/roy20010327)  
-[]()
+[Priyanshu Rastogi](https://github.com/Oriyans-sunset)
 ## Part 3
 
 ## Part 4
