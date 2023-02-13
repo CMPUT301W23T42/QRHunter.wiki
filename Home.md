@@ -19,7 +19,7 @@ Ruiyu Yuan: roy20010327
   
 [Product Backlog](https://github.com/orgs/CMPUT301W23T42/projects/1/views/1)   
 
-[User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Markups)
+[User Interface Mockup](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockup)
 
 [Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences)
 
