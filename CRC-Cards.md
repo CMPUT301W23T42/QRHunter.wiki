@@ -43,6 +43,7 @@
 |-----------------|--------------|
 | Represents Location of QR Codes | QR Code |
 | Provides Location data to Map | Map |
+| Prompts player for permission | Player |
 
 ## Photo
 |Responsibilities | Collaborators|
@@ -56,9 +57,10 @@
 | Represents the Device Camera | Device |
 | Scans QR Code | QR Code |
 | Takes Photo of QR Code Object/Location | Photo |
+| Prompts player for permission | Player |
 
 ## Device
 |Responsibilities | Collaborators|
 |-----------------|--------------|
-| Represents the Device |  |
 | Allows Player interaction | Player |
+| Represents the Device |  |
