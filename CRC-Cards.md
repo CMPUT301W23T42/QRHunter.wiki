@@ -1,7 +1,6 @@
 ## Player
 | **Responsibilities** | **Collaborators** |
 | ---------------- | ------------- |
-| Represents the player | System |
 | Player interacts with application system on device | Device |
 | Interacts with own profile | Player Profile |
 | Can view, add or delete QR Codes | QR Codes |
@@ -29,7 +28,7 @@
 ## QR Code
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Represent the QR Code with a unique human readable name, visual description and score | System |
+| Represent the QR Code with a unique human readable name, visual description and score |  |
 | Store Player comments |  |
 | Stores and allows access to list of players that have scanned code so far |  |
 
@@ -58,18 +57,8 @@
 | Scans QR Code | QR Code |
 | Takes Photo of QR Code Object/Location | Photo |
 
-## System
-|Responsibilities | Collaborators|
-|-----------------|--------------|
-| Represents the Application System on Device | Device |
-| Prompts User for Photo | Photo |
-| Prompts User to keep Location | Location |
-| Updates Player Profile info | Player Profile |
-| Does game stuff |  |
-
 ## Device
 |Responsibilities | Collaborators|
 |-----------------|--------------|
 | Represents the Device |  |
 | Allows Player interaction | Player |
-| Runs the Application System | System |
