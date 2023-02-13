@@ -25,6 +25,13 @@
 | Displays Player username, associated score and rank | Player Profile |
 | Ranks player's highest scoring QR Codes | QR Code |
 
+## Wallet
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Displays all scanned QR codes | QR Code, Player Profile |
+| Stores Photo of QR Code Object/Location | Camera |
+| Displays unique name for each QR code |  |
+
 ## QR Code
 | Responsibilities | Collaborators |
 |------------------|---------------|
