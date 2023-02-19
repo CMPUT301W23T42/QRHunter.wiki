@@ -13,6 +13,10 @@ Samrathjit Sandhu: Sam-Sandhu
 
 Ruiyu Yuan: roy20010327
 
+## Meetings
+
+[Meetings] (https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings) <br>
+
 ## Project Part 2 Deliverables
 
 [CRC Cards](https://github.com/CMPUT301W23T42/QRHunter/wiki/CRC-Cards)
