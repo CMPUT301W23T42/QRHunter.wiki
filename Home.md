@@ -15,7 +15,7 @@ Ruiyu Yuan: roy20010327
 
 ## Meetings
 
-[Meetings] (https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings) <br>
+[Meetings](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings) <br>
 
 ## Project Part 2 Deliverables
 
