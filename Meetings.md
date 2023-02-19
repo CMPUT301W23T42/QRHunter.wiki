@@ -3,9 +3,9 @@
 ## add previous meetings
 
 ## Feb 18th
-Started
-Ended
+Started: 7:00 PM
+Ended: 8:47 PM
 
-Discussed
+Discussed: Assigned difficulty scores to each issue. Collected issues which are similar and groups difficulty. 
 
 
