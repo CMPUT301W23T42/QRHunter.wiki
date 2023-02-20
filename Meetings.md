@@ -12,4 +12,4 @@ Discussed: Assigned difficulty scores to each issue. Collected issues which are 
 Started: 9:00 PM
 Ended: ?
 
-Discussed: ?
+Discussed: Decided roles.
