@@ -8,4 +8,8 @@ Ended: 8:47 PM
 
 Discussed: Assigned difficulty scores to each issue. Collected issues which are similar and groups difficulty. 
 
+## Feb 19th
+Started: 9:00 PM
+Ended: ?
 
+Discussed: ?
