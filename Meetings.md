@@ -10,6 +10,6 @@ Discussed: Assigned difficulty scores to each issue. Collected issues which are 
 
 ## Feb 19th
 Started: 9:00 PM
-Ended: ?
+Ended: 10:00 PM
 
 Discussed: Decided roles.
