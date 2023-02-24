@@ -12,4 +12,10 @@ Discussed: Assigned difficulty scores to each issue. Collected issues which are 
 Started: 9:00 PM
 Ended: 10:00 PM
 
-Discussed: Decided roles.
+Discussed: Decided issues that each member will complete.
+
+## Feb 22th
+Started: 7:00PM
+Ended: 8:00 PM
+
+Discussed: We all showed our progress on our current issues.
