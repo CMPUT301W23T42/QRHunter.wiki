@@ -23,4 +23,5 @@ Discussed: We all showed our progress on our current issues.
 ## Mar 7th
 Started: 7:00PM
 Ended:
+
 Discussed: Talked about projects and discussed details about certain stories. Talked about merging branches.
