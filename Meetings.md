@@ -1,10 +1,10 @@
-## Feb 18th
+## Feb 16th
 Started: 7:00 PM
 Ended: 8:47 PM
 
 Discussed: Assigned difficulty scores to each issue. Collected issues which are similar and groups difficulty. 
 
-## Feb 16th
+## Feb 18th
 Started: 7:00PM
 Ended: 7:30PM
 
