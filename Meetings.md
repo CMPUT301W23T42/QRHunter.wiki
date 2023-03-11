@@ -1,5 +1,3 @@
-### Meetings
-
 ## Feb 18th
 Started: 7:00 PM
 Ended: 8:47 PM
