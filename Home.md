@@ -39,7 +39,3 @@ Ruiyu Yuan: roy20010327
 [Sprint Planning and Reviews](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings)<br>
 
 ## Project Part 4 Deliverables
-
-
-## Project Part 5 Deliverables  
-
