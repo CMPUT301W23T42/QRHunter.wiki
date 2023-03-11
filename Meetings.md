@@ -14,7 +14,7 @@ Discussed: Gave a review to the TA of what we did (not much at this point) and T
 Started: 9:00 PM
 Ended: 10:00 PM
 
-Discussed: Decided issues that each member will complete. This week Daniel decided to make the tab manager on the main activity so we can navigate through the fragments and Ruiyu created a database for testing. Isaac started work on the scanner fragment to be able to scan QR codes.
+Discussed: Decided issues that each member will complete. This week Daniel decided to make the tab manager on the main activity so we can navigate through the fragments and Ruiyu created a database for testing. Isaac started work on the scanner fragment to be able to scan and add QR codes.
 
 ## Feb 22th
 Started: 7:00PM
