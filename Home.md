@@ -31,9 +31,13 @@ Ruiyu Yuan: roy20010327
   
 ## Project Part 3 Deliverables
 [Code Documentation](https://github.com/CMPUT301W23T42/QRHunter/wiki/Code-Documentation)<br>
+
 [UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/UML)<br>
+
 [Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences3)<br>
+
 [Sprint Planning and Reviews](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings)<br>
+
 ## Project Part 4 Deliverables
 
 
