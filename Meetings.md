@@ -4,11 +4,17 @@ Ended: 8:47 PM
 
 Discussed: Assigned difficulty scores to each issue. Collected issues which are similar and groups difficulty. 
 
+## Feb 16th
+Started: 7:00PM
+Ended: 7:30PM
+
+Discussed: Gave a review to the TA of what we did (not much at this point) and TA gave us advice.
+
 ## Feb 19th
 Started: 9:00 PM
 Ended: 10:00 PM
 
-Discussed: Decided issues that each member will complete.
+Discussed: Decided issues that each member will complete. This week Daniel decided to make the tab manager on the main activity so we can navigate through the fragments and Ruiyu created a database for testing. Isaac started work on the scanner fragment to be able to scan QR codes.
 
 ## Feb 22th
 Started: 7:00PM
@@ -20,7 +26,7 @@ Discussed: We all showed our progress on our current issues.
 Started: 7:00PM
 Ended: 8:00PM
 
-Discussed: Team members asked and answered questions about project. Merged a few branches and resolved conflicts.
+Discussed: Team members asked and answered questions about project. Merged a few branches and resolved conflicts. Zihan started Wallet functionality.
 
 ## Mar 2nd
 Started: 7:00PM
