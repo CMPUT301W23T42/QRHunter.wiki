@@ -1,7 +1,5 @@
 ### Meetings
 
-## add previous meetings
-
 ## Feb 18th
 Started: 7:00 PM
 Ended: 8:47 PM
@@ -20,8 +18,20 @@ Ended: 8:00 PM
 
 Discussed: We all showed our progress on our current issues.
 
+## Feb 26th
+Started: 7:00PM
+Ended: 8:00PM
+
+Discussed: Team members asked and answered questions about project. Merged a few branches and resolved conflicts.
+
+## Mar 2nd
+Started: 7:00PM
+Ended: 8:00PM
+
+Discussed: Fixed some errors in the app when pulling form database to Wallet and made some more design decisions on project. Q/A and merging was done as well. Discussed about testing.
+
 ## Mar 7th
 Started: 7:00PM
-Ended:
+Ended: 8:00PM
 
-Discussed: Talked about projects and discussed details about certain stories. Talked about merging branches.
+Discussed: Discussed details about when certain stories e.g those related to map, will be done. Discussed about UML, Testing. 
