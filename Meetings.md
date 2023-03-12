@@ -26,7 +26,7 @@ Discussed: We all showed our progress on our current issues.
 Started: 7:00PM
 Ended: 8:00PM
 
-Discussed: Team members asked and answered questions about project. Merged a few branches and resolved conflicts. Zihan started work on seeing QR codes and removing them. Ruiyu will add the declining the geolocation function, put location and other info into the database and add functionality on commenting QR code. Sam started work on the player search functionality.
+Discussed: Team members asked and answered questions about project. Merged a few branches and resolved conflicts. Zihan started work on seeing QR codes and removing them. Ruiyu will add the declining the geolocation function, get current location, put qrinfo into the database and add functionality on commenting QR code. Sam started work on the player search functionality.
 
 ## Mar 2nd
 Started: 7:00PM
