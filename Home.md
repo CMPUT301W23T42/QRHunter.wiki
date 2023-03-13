@@ -30,6 +30,8 @@ Ruiyu Yuan: roy20010327
 [Work Distribution](https://github.com/CMPUT301W23T42/QRHunter/wiki/Work-Distribution)  
   
 ## Project Part 3 Deliverables
+[JavaDoc](https://github.com/CMPUT301W23T42/QRHunter/wiki/javadoc)<br>
+
 [UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/UML)<br>
 
 [User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups3) <br>
@@ -38,6 +40,6 @@ Ruiyu Yuan: roy20010327
 
 [Sprint Planning and Reviews](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings)<br>
 
-[JavaDoc](https://github.com/CMPUT301W23T42/QRHunter/wiki/javadoc)<br>
+
 
 ## Project Part 4 Deliverables
