@@ -38,4 +38,10 @@ Discussed: TA checked our progress and gave us advice. Fixed some errors in the 
 Started: 7:00PM
 Ended: 8:00PM
 
-Discussed: Discussed details about when certain stories e.g those related to map, will be done. Discussed about UML, Unit and Intent Testing. 
+Discussed: Discussed details about when certain stories e.g those related to map, will be done. Discussed about UML, Unit and Intent Testing.
+
+## Mar 12th
+Started: 7:00PM
+Ended: 8:00PM
+
+Discussed: Final discussion before deadline of part 3. Made sure all deliverables were ready. We wrote down javadoc comments and fixed some issues with the too.
