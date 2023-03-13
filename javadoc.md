@@ -1,1 +1,1 @@
-<html>https://github.com/CMPUT301W23T42/QRHunter/blob/main/app/javadocs/index.html</html>
+[link html](https://github.com/CMPUT301W23T42/QRHunter/blob/main/app/javadocs/index.html)
