@@ -32,7 +32,7 @@ Discussed: Team members asked and answered questions about project. Merged a few
 Started: 7:00PM
 Ended: 8:00PM
 
-Discussed: TA checked our progress and gave us advice. Fixed some errors in the app when pulling form database to Wallet and made some more design decisions on project. Q/A and merging was done as well. Discussed about testing. Zihan worked on sorting the list of QR codes and seeing the total scanned and total points. 
+Discussed: TA checked our progress and gave us advice. Fixed some errors in the app when pulling form database to Wallet and made some more design decisions on project. Q/A and merging was done as well. Discussed about testing. Zihan worked on sorting the list of QR codes and seeing the total scanned and total points. Sam starting work on sorting the leaderboard.
 
 ## Mar 7th
 Started: 7:00PM
