@@ -34,9 +34,9 @@ Ruiyu Yuan: roy20010327
 
 [UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/UML)<br>
 
-[User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups) <br>
+[User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups3) <br>
 
-[Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences)<br>
+[Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences3)<br>
 
 [Sprint Planning and Reviews](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings)<br>
 
