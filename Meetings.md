@@ -14,7 +14,7 @@ Discussed: Gave a review to the TA of what we did (not much at this point) and T
 Started: 9:00 PM
 Ended: 10:00 PM
 
-Discussed: Decided issues that each member will complete. This week Daniel decided to make the tab manager on the main activity so we can navigate through the fragments and Ruiyu will a database for testing along with QR profile fragment. Isaac started work on the QR code functionality such as name and visual representation along with the scanner fragment code to scan and add the QR code. Zihan worked on UI for wallet.
+Discussed: Decided issues that each member will complete. This week Daniel decided to make the tab manager on the main activity and the profile fragment so we can navigate through the fragments and Ruiyu will a database for testing along with QR profile fragment. Isaac started work on the QR code functionality such as name and visual representation along with the scanner fragment code to scan and add the QR code. Zihan worked on UI for wallet.
 
 ## Feb 22th
 Started: 7:00PM
