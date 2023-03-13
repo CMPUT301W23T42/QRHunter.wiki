@@ -44,4 +44,4 @@ Discussed: Discussed details about when certain stories e.g those related to map
 Started: 7:00PM
 Ended: 8:00PM
 
-Discussed: Final discussion before deadline of part 3. Made sure all deliverables were ready. We wrote down javadoc comments and fixed some issues with the too.
+Discussed: Final discussion before deadline of part 3. Made sure all deliverables were ready. We wrote down javadoc comments and fixed some issues with the app too.
