@@ -45,3 +45,8 @@ Started: 7:00PM
 Ended: 8:00PM
 
 Discussed: Final discussion before deadline of part 3. Made sure all deliverables were ready. We wrote down javadoc comments and fixed some issues with the app too.
+
+## March 13th
+Started: 7:00PM
+Ended: 12:00AM
+Discussed: Merged pull requests and finalized prototype project. Finished UML, javadoc, updated storyboard UI. 
