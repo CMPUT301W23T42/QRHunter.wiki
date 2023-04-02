@@ -50,3 +50,18 @@ Discussed: Final discussion before deadline of part 3. Made sure all deliverable
 Started: 7:00PM
 Ended: 12:00AM
 Discussed: Merged pull requests and finalized prototype project. Finished UML, javadoc, updated storyboard UI. 
+
+## March 16th
+Started: 7:00PM
+Ended: 8:00PM
+Discussed: Discussed how to move forward for Part 4. Priyanshu started work on Map functionality, Sam started work on the High QRCode Leaderboard functionality, Roy worked on saving photos to storage. Zihan and Sam made the Player profile fragment when clicking on the leaderboard. Daniel and Isaac fixed bugs.
+
+## March 23rd
+Started: 7:00PM
+Ended: 8:00PM
+Discussed: TA checked our progress. Meeting about what story features were left to complete. Set a deadline on next week to complete all stories and addressed what to do after that. e.g Fix bugs, fix UI etc.
+
+## March 30th
+Started: 5:30PM
+Ended: 7:00PM
+Discussed: Went to lab to practice using projector for presentation. TA checked our progress. Noted down issues we were having with app and everyone assigned themselves something to do. Priyanshu was working on Map crashing issue. Zihan, Sam, Isaac made unit tests. Sam fixed leaderboard issue. Isaac fixed Wallet UI and other issues. Daniel fixed miscellaneous issues. Roy worked on issues with deleting from the database where not all the things of the QRcode get deleted.
