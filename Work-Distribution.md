@@ -15,6 +15,7 @@
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)
 ## Part 3
 Zihan Hossain
+
 Wallet functionality, UI and Intent Testing
 
 ## Part 4
