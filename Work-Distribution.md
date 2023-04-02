@@ -15,8 +15,8 @@
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)
 ## Part 3
 ### Zihan Hossain
-Wallet functionality, UI and Intent Testing
+Wallet functionality and UI, Intent Testing, Sprint Planning and Review, UML, documentation
 
 ## Part 4
-
-## Part 5
+### Zihan Hossain
+Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
