@@ -45,4 +45,6 @@ Ruiyu Yuan: roy20010327
 
 [Work Distribution](https://github.com/CMPUT301W23T42/QRHunter/wiki/Work-Distribution)<br>
 
-[Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences-4)
+[Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences-4)<br>
+
+[User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups4)
