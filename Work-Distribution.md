@@ -14,8 +14,7 @@
 [Priyanshu Rastogi](https://github.com/Oriyans-sunset) <br>
 [Isaac Stamatelakis](https://github.com/Isaac-Stamatelakis)
 ## Part 3
-Zihan Hossain
-
+### Zihan Hossain
 Wallet functionality, UI and Intent Testing
 
 ## Part 4
