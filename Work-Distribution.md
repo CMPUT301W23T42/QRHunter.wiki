@@ -23,4 +23,4 @@ Leaderboard functionality and UI for user profiles, Sprint Planning and Review, 
 ### Zihan Hossain
 Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
 ### Priyanshu Rastogi
-Map functionality and UI, documentation
+Map functionality and UI, Sprint Planning and Review, documentation
