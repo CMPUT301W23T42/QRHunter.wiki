@@ -50,3 +50,5 @@ Ruiyu Yuan: roy20010327
 [User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups4)
 
 [UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/Final-UML)
+
+[Product Backlog](https://github.com/orgs/CMPUT301W23T42/projects/1/views/1)   
