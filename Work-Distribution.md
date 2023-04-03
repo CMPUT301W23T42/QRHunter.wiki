@@ -19,7 +19,7 @@ Wallet functionality and UI, Intent Testing, Sprint Planning and Review, UML, do
 ### Priyanshu Rastogi
 Leaderboard functionality and UI for user profiles, Sprint Planning and Review, documentation
 ### Isaac Stamatelakis
-Scanner Fragment, QRCode name, image, and score generators, onQrAddDialog, UML, documentation
+Scanner Fragment, QRCode generators(name, image, score), onQrAddDialog, UML, documentation
 ## Part 4
 ### Zihan Hossain
 Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
