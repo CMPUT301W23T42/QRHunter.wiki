@@ -69,3 +69,9 @@ Started: 5:30PM
 Ended: 7:00PM
 
 Discussed: Went to lab to practice using projector for presentation. TA checked our progress. Noted down issues we were having with app and everyone assigned themselves something to do. Priyanshu was working on Map crashing issue. Zihan, Sam, Isaac made unit tests. Sam fixed leaderboard issue. Isaac fixed Wallet UI and other issues. Daniel fixed miscellaneous issues. Roy worked on issues with deleting from the database where not all the things of the QRcode get deleted.
+
+## Apr 3rd
+Started: 11:30AM
+Ended: 12:30PM
+
+Discussed: Checked all deliverables to see if they were completed. Prepared repository for submission.
