@@ -48,3 +48,5 @@ Ruiyu Yuan: roy20010327
 [Storyboard Sequences](https://github.com/CMPUT301W23T42/QRHunter/wiki/Storyboard-Sequences4)<br>
 
 [User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups4)
+
+[UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/Final-UML)
