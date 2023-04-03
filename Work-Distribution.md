@@ -29,6 +29,8 @@ QRProfile functionality and intent test. Adding comments on QR code and unit tes
 Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
 ### Priyanshu Rastogi
 Map functionality and UI, Sprint Planning and Review, documentation
+### Samrathjit Sandhu
+High-scoring QR code fragment UI and functionality, sprint planning and review, UML documentation 
 ### Isaac Stamatelakis
 Some of Camera Fragment, refactored previous code, bug fixing and testing, Unit Tests
 ### Ruiyu Yuan
