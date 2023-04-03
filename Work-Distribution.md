@@ -35,3 +35,5 @@ High-scoring QR code fragment UI and functionality, sprint planning and review, 
 Some of Camera Fragment, refactored previous code, bug fixing and testing, Unit Tests
 ### Ruiyu Yuan
 Recording images of surrounding both locally and database. UI mockup and storyboard update, bug fixing.
+### Daniel Castro
+Scoring functionality, Github Actions Setup and Unit/UI Tests and Bug Fixing
