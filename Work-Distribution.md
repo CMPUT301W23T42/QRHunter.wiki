@@ -29,4 +29,5 @@ Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
 Map functionality and UI, Sprint Planning and Review, documentation
 ### Isaac Stamatelakis
 Some of Camera Fragment, refactored previous code, bug fixing and testing, Unit Tests
-
+### Ruiyu Yuan
+Recording images of surrounding both locally and database. UI mockup and storyboard update, bug fixing.
