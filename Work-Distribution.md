@@ -16,7 +16,11 @@
 ## Part 3
 ### Zihan Hossain
 Wallet functionality and UI, Intent Testing, Sprint Planning and Review, UML, documentation
+### Priyanshu Rastogi
+Leaderboard functionality and UI for user profiles, Sprint Planning and Review, documentation
 
 ## Part 4
 ### Zihan Hossain
 Searched Player Profile functionality, Unit Tests, Sprint Planning and Review
+### Priyanshu Rastogi
+Map functionality and UI, documentation
