@@ -41,6 +41,9 @@ Ruiyu Yuan: roy20010327
 
 
 ## Project Part 4 Deliverables
+
+[Product Backlog](https://github.com/orgs/CMPUT301W23T42/projects/1/views/1)
+
 [Sprint Planning and Reviews](https://github.com/CMPUT301W23T42/QRHunter/wiki/meetings)<br>
 
 [Work Distribution](https://github.com/CMPUT301W23T42/QRHunter/wiki/Work-Distribution)<br>
@@ -50,5 +53,4 @@ Ruiyu Yuan: roy20010327
 [User Interface Mockups](https://github.com/CMPUT301W23T42/QRHunter/wiki/User-Interface-Mockups4)
 
 [UML](https://github.com/CMPUT301W23T42/QRHunter/wiki/Final-UML)
-
-[Product Backlog](https://github.com/orgs/CMPUT301W23T42/projects/1/views/1)   
+   
